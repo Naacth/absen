@@ -88,6 +88,9 @@
             <div>Mode Fonnte: <strong>{{ config('sppg.fonnte.enabled') ? 'AKTIF (Live API)' : 'DRY RUN (Log Lokal)' }}</strong></div>
             <div>Endpoint: <code class="bg-slate-100 px-1 rounded">{{ config('sppg.fonnte.endpoint') }}</code></div>
             <div>Token terkonfigurasi: <strong>{{ config('sppg.fonnte.token') ? 'Ya' : 'Belum diisi di .env' }}</strong></div>
+            <div class="pt-2 text-[11px] text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-2">
+                Catatan: Koordinat dan radius aktif dibaca dari tabel <code>geofence_settings</code> di database. Ubah melalui form di samping agar langsung berlaku (mengubah <code>.env</code> saja hanya berlaku saat seeder awal).
+            </div>
         </div>
         <form method="POST" action="{{ route('admin.geofence.test-fonnte') }}">
             @csrf

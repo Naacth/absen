@@ -17,8 +17,8 @@ class SppgSeeder extends Seeder
         GeofenceSetting::query()->updateOrCreate(
             ['location_name' => 'SPPG Curug Cukanggalih 2'],
             [
-                'latitude' => -6.2577369,
-                'longitude' => 106.5500299,
+                'latitude' => -6.2578377,
+                'longitude' => 106.5500519,
                 'radius_meters' => 100,
                 'max_gps_accuracy_meters' => 150,
                 'liveness_threshold' => 0.85,

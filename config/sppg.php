@@ -4,9 +4,9 @@ return [
     'unit_name' => env('SPPG_UNIT_NAME', 'SPPG Curug Cukanggalih 2'),
 
     'geofence' => [
-        // Titik pin Google Maps SPPG Curug (Drijaya Wahana Perkasa) - Curug Cukanggalih 2
-        'default_latitude' => (float) env('SPPG_DEFAULT_LATITUDE', -6.2577369),
-        'default_longitude' => (float) env('SPPG_DEFAULT_LONGITUDE', 106.5500299),
+        // Titik koordinat presisi SPPG Curug Cukanggalih 2
+        'default_latitude' => (float) env('SPPG_DEFAULT_LATITUDE', -6.2578377),
+        'default_longitude' => (float) env('SPPG_DEFAULT_LONGITUDE', 106.5500519),
         'default_radius_meters' => (int) env('SPPG_DEFAULT_RADIUS_METERS', 100),
         'default_max_gps_accuracy' => (int) env('SPPG_MAX_GPS_ACCURACY', 150),
     ],
